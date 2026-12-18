@@ -1,2 +1,24 @@
 /drum_samples
 *.npy
+
+# Local environments and generated artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.env
+*.zip
+*.h5
+*.keras
+*.ckpt
+*.tfrecord*
+debug_img/
+output/
+/version1/drum_samples/
+/groove_v2/data/
+/groove_v2/processed/
+/groove_v2/models/
+# Local test recordings (existing tracked fixtures remain tracked)
+/TestSound/*.mp3
+/TestSound/*.wav
+/version1/TestSound/

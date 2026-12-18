@@ -1,0 +1,78 @@
+# Groove V2 .gitignore
+
+# Data directories
+data/
+processed/
+output/
+
+# Model files
+models/checkpoints/
+models/final/
+*.h5
+*.keras
+*.pb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Large files
+*.zip
+*.tar.gz
+*.npz
+*.npy
+
+# Exceptions (keep these)
+!requirements_v2.txt
+!README_GROOVE_V2.md
+!WORKFLOW_GUIDE.md
+!VERSION_HISTORY.md
+
